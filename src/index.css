@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-bg: #F5F7F5;
+  --color-brand-sage: #4A5D4E;
+  --color-brand-tan: #D4A373;
+  --color-brand-text: #2D3436;
+  --color-brand-muted: #636E72;
+  --color-brand-border: #E1E8E1;
+  --color-brand-khaki: #E9E3D5;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply text-brand-sage font-semibold tracking-tight;
+  }
+}
+
+.hero-badge {
+  @apply bg-white/15 px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-[0.1em] text-white w-fit mb-4;
+}
+
+.booking-header {
+  @apply p-5 bg-[#FAFAFA] border-b border-brand-border;
+}
+
+.service-icon-bg {
+  @apply w-10 h-10 bg-[#F0F4F0] rounded-lg flex items-center justify-center text-brand-sage;
+}
